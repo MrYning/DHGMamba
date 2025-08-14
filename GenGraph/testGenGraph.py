@@ -21,7 +21,7 @@ def load_grid_data(fileName):
 
 def select_index(grid_data):
     index_ls = list()
-
+    a = 1
     return index_ls
 
 
